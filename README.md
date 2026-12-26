@@ -4,10 +4,10 @@ A single-file web app that estimates home appliance energy consumption and cost,
 
 ## Live Demo / رابط المشاركة المباشر
 
-**[Open Home Energy & Cost Analyzer](https://ahmedkawara207-hue.github.io/Home-Energy-Analyzer/)**
+**[Open Home Energy & Cost Analyzer](https://ahmedkawara.github.io/Home-Energy-Analyzer/)**
 
 ```
-https://ahmedkawara207-hue.github.io/Home-Energy-Analyzer/
+https://ahmedkawara.github.io/Home-Energy-Analyzer/
 ```
 
 ## Features
